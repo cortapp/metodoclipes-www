@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willian Costa · Método CLIPES</title>
+  <meta name="description" content="Mentoria online, treinamentos presenciais e palestras com Willian Costa. O Método CLIPES desenvolve comunicação, liderança, inteligência emocional, produtividade, educação financeira e sistema de negócios.">
+  <meta name="theme-color" content="#060606">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Willian Costa · Método CLIPES">
+  <meta property="og:description" content="Seis pilares para atravessar o tabuleiro: comunicação, liderança, inteligência emocional, produtividade, educação financeira e sistema de negócios.">
+  <meta property="og:image" content="img/hero-xadrez-1100.webp">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" as="image" href="img/hero-xadrez-1100.webp" imagesrcset="img/hero-xadrez-640.webp 640w, img/hero-xadrez-1100.webp 1100w, img/hero-xadrez-1800.webp 1800w" imagesizes="(min-width: 960px) 40vw, 92vw">
+  <script>document.documentElement.className = 'js';</script>
+  <script defer src="./assets/index-4VSg6D7b.js"></script>
+  <link rel="stylesheet" href="./assets/style-D8lNxqUd.css">
+</head>
+<body>
+
+  <svg class="sprites" aria-hidden="true" focusable="false">
+    <symbol id="peao" viewBox="0 0 40 56">
+      <circle cx="20" cy="12" r="8.5"/>
+      <path d="M10.5 21.5h19a1.6 1.6 0 0 1 0 3.2h-19a1.6 1.6 0 0 1 0-3.2z"/>
+      <path d="M15 25.5c0 9-4.6 13.5-6 20h22c-1.4-6.5-6-11-6-20z"/>
+      <rect x="5.5" y="46.5" width="29" height="6.5" rx="2"/>
+    </symbol>
+    <symbol id="dama" viewBox="0 0 40 56">
+      <circle cx="5" cy="12.5" r="2.8"/>
+      <circle cx="20" cy="6.5" r="2.8"/>
+      <circle cx="35" cy="12.5" r="2.8"/>
+      <circle cx="12.2" cy="8.5" r="2.3"/>
+      <circle cx="27.8" cy="8.5" r="2.3"/>
+      <path d="M5.5 15.5l5.5 14.5h18l5.5-14.5-6.5 7-0.7-11.5-7.3 10-7.3-10-0.7 11.5z"/>
+      <path d="M11.5 31.5c1 7.5-1.8 10.5-2.5 14h22c-0.7-3.5-3.5-6.500-2.5-14z"/>
+      <rect x="5.5" y="46.5" width="29" height="6.5" rx="2"/>
+    </symbol>
+    <symbol id="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="ruido" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__barra">
+      <a class="nav__marca" href="#topo" aria-label="Willian Costa, início">
+        <span class="nav__logo"><svg aria-hidden="true"><use href="#peao"/></svg></span>
+        <span>Willian Costa</span>
+      </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#historia">História</a>
+        <a href="#metodo">Método</a>
+        <a href="#programas">Programas</a>
+        <a href="#palcos">Palcos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao--claro botao--p nav__cta" href="#aplicar">Aplicar <svg aria-hidden="true"><use href="#seta"/></svg></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- a página é a coluna "a" do tabuleiro: oito casas, da abertura à aplicação -->
+  <nav class="trilha" aria-label="Casas da página" data-trilha>
+    <div class="trilha__casas">
+      <a href="#aplicar" title="Aplicação"><span>8</span></a>
+      <a href="#paraquem" title="Para quem é"><span>7</span></a>
+      <a href="#palcos" title="Os palcos"><span>6</span></a>
+      <a href="#programas" title="Os programas"><span>5</span></a>
+      <a href="#metodo" title="O método"><span>4</span></a>
+      <a href="#historia" title="A história"><span>3</span></a>
+      <a href="#ideia" title="A ideia"><span>2</span></a>
+      <a href="#topo" title="Início"><span>1</span></a>
+    </div>
+    <div class="trilha__peca" data-trilha-peca aria-hidden="true">
+      <svg class="peca-peao"><use href="#peao"/></svg>
+      <svg class="peca-dama"><use href="#dama"/></svg>
+    </div>
+  </nav>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav aria-label="Menu">
+      <a href="#historia"><small>01</small>História</a>
+      <a href="#metodo"><small>02</small>Método</a>
+      <a href="#programas"><small>03</small>Programas</a>
+      <a href="#palcos"><small>04</small>Palcos</a>
+      <a href="#duvidas"><small>05</small>Dúvidas</a>
+      <a href="#aplicar"><small>06</small>Aplicar</a>
+    </nav>
+    <p class="menu__pe">Método CLIPES · Mentoria, treinamentos presenciais e palestras</p>
+  </div>
+
+  <main>
+
+    <!-- ============ ABERTURA ============ -->
+    <section class="hero" id="topo">
+      <div class="hero__fundo" aria-hidden="true"><div class="hero__piso"></div></div>
+
+      <div class="hero__texto">
+        <a class="selo" href="#metodo" data-entra>
+          <span class="selo__ponto"></span>
+          <span>Método CLIPES</span>
+          <span class="selo__traco"></span>
+          <span class="selo__fraco">6 pilares, 1 travessia</span>
+          <svg aria-hidden="true"><use href="#seta"/></svg>
+        </a>
+        <h1 class="hero__titulo grad" data-entra>Todo peão pode <em>atravessar</em> o tabuleiro.</h1>
+        <p class="hero__sub" data-entra>Willian Costa saiu do chão de fábrica para auditórios lotados. No Método CLIPES ele ensina, em seis pilares, a travessia que fez.</p>
+        <div class="hero__acoes" data-entra>
+          <a class="botao botao--claro" href="#aplicar">Aplicar para a mentoria <svg aria-hidden="true"><use href="#seta"/></svg></a>
+          <a class="botao botao--vidro" href="#metodo">Conhecer o método</a>
+        </div>
+        <ul class="hero__meta" data-entra>
+          <li><b>06</b><span>pilares</span></li>
+          <li><b>04</b><span>programas</span></li>
+          <li><b>03</b><span>formatos: online, presencial e palestras</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual" data-hero-visual>
+        <div class="hero__halo" aria-hidden="true"></div>
+        <figure class="hero__foto" data-hero-foto data-xadrez="agora">
+          <img src="img/hero-xadrez-1100.webp"
+               srcset="img/hero-xadrez-640.webp 640w, img/hero-xadrez-1100.webp 1100w, img/hero-xadrez-1800.webp 1800w"
+               sizes="(min-width: 960px) 40vw, 92vw"
+               width="1800" height="2250" alt="Willian Costa concentrado diante de um tabuleiro de xadrez" fetchpriority="high">
+        </figure>
+        <div class="flut flut--sigla" data-flut="0.6" aria-hidden="true">
+          <p class="flut__rotulo">Método CLIPES</p>
+          <div class="flut__letras"><b>C</b><b>L</b><b>I</b><b>P</b><b>E</b><b>S</b></div>
+        </div>
+        <div class="flut flut--promo" data-flut="-0.8" aria-hidden="true">
+          <span class="flut__peca"><svg><use href="#peao"/></svg></span>
+          <span class="flut__linha"><i></i></span>
+          <span class="flut__peca flut__peca--dama"><svg><use href="#dama"/></svg></span>
+          <p><b>Casa 06</b>o peão é promovido</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ============ -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa__trilho" data-faixa>
+        <span><b>C</b>Comunicação</span>
+        <span><b>L</b>Liderança</span>
+        <span><b>I</b>Inteligência emocional</span>
+        <span><b>P</b>Produtividade</span>
+        <span><b>E</b>Educação financeira</span>
+        <span><b>S</b>Sistema de negócios</span>
+      </div>
+    </div>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" id="ideia">
+      <p class="tag" data-surgir><b>a2</b>A ideia</p>
+      <p class="manifesto__texto" data-palavras>No xadrez, o peão é a peça de menor valor. É também a única que pode se tornar outra. Para isso ele precisa de <em>seis casas</em> e de um plano. O Método CLIPES é esse plano.</p>
+      <div class="manifesto__base">
+        <p data-surgir>Da segunda à oitava fileira do tabuleiro são seis casas. Cada letra de CLIPES é uma delas: uma habilidade que se aprende, se pratica e se mede.</p>
+        <a class="link" href="#metodo" data-surgir>Ver as seis casas <svg aria-hidden="true"><use href="#seta"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ HISTÓRIA ============ -->
+    <section class="historia" id="historia">
+      <header class="cab">
+        <p class="tag" data-surgir><b>a3</b>A história</p>
+        <h2 class="titulo grad" data-surgir>De peão <em>a um milhão.</em></h2>
+        <p class="cab__lead" data-surgir>É o nome da palestra dele e o resumo do caminho: três capítulos, do uniforme ao método.</p>
+      </header>
+
+      <div class="atos">
+        <article class="ato" data-surgir>
+          <figure class="ato__foto" data-xadrez>
+            <img src="img/uniforme-640.webp" srcset="img/uniforme-640.webp 640w, img/uniforme-1100.webp 1100w" sizes="(min-width: 960px) 30vw, 92vw" width="1037" height="1500" loading="lazy" alt="Willian Costa de uniforme e capacete, apresentando a palestra De Peão a Um Milhão">
+            <figcaption class="pilula">Capítulo I</figcaption>
+          </figure>
+          <div class="ato__texto">
+            <h3>O uniforme</h3>
+            <p>Antes do terno, Willian vestiu uniforme e capacete. Foi peão de verdade: turno, cartão de ponto e a sensação de que o jogo já estava decidido por outras pessoas.</p>
+            <p>Ele ainda sobe ao palco com esse uniforme. É a forma de lembrar a plateia, e a si mesmo, de onde a travessia começa.</p>
+          </div>
+        </article>
+
+        <article class="ato" data-surgir>
+          <figure class="ato__foto" data-xadrez>
+            <img src="img/palco-terno-1100.webp" srcset="img/palco-terno-640.webp 640w, img/palco-terno-1100.webp 1100w, img/palco-terno-1800.webp 1800w" sizes="(min-width: 960px) 30vw, 92vw" width="1800" height="1125" loading="lazy" alt="Willian Costa de terno no palco, com o auditório cheio e de mãos levantadas ao fundo">
+            <figcaption class="pilula">Capítulo II</figcaption>
+          </figure>
+          <div class="ato__texto">
+            <h3>O palco</h3>
+            <p>O que mudou a história dele foi aprender, uma por vez, as habilidades que ninguém ensina a quem está no chão de fábrica: falar bem, liderar gente, dominar as emoções, render mais no mesmo dia, cuidar do dinheiro e construir um negócio.</p>
+            <p>Essa trajetória virou a palestra <em>De Peão a Um Milhão</em> e passou a encher auditórios.</p>
+          </div>
+        </article>
+
+        <article class="ato" data-surgir>
+          <figure class="ato__foto" data-xadrez>
+            <img src="img/retrato-casaco-1100.webp" srcset="img/retrato-casaco-640.webp 640w, img/retrato-casaco-1100.webp 1100w, img/retrato-casaco-1800.webp 1800w" sizes="(min-width: 960px) 30vw, 92vw" width="1596" height="2000" loading="lazy" alt="Retrato de Willian Costa de casaco e cachecol, ouvindo com atenção">
+            <figcaption class="pilula">Capítulo III</figcaption>
+          </figure>
+          <div class="ato__texto">
+            <h3>O método</h3>
+            <p>Depois de anos formando equipes e líderes, Willian organizou o que funcionou em seis pilares. Deu a eles um nome fácil de lembrar e uma ordem que faz sentido.</p>
+            <p>Hoje ele ensina o Método CLIPES a quem decidiu parar de ser peça e começar a jogar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MÉTODO ============ -->
+    <section class="metodo" id="metodo">
+      <header class="cab cab--centro">
+        <p class="tag" data-surgir><b>a4</b>O método</p>
+        <h2 class="titulo grad" data-surgir>Seis letras. <em>Seis casas.</em> Uma travessia.</h2>
+        <p class="cab__lead" data-surgir>CLIPES é a sigla das seis competências que sustentam uma vida e um negócio. Elas seguem uma ordem: primeiro você aprende a se comunicar, depois a liderar, até construir um sistema que funciona sem depender só de você.</p>
+      </header>
+
+      <div class="travessia" data-travessia>
+        <div class="travessia__palco">
+          <div class="janela">
+            <div class="janela__barra">
+              <span class="janela__pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="abas" role="tablist" aria-label="Pilares do método">
+                <button class="aba" type="button" data-aba="0"><b>C</b><span>Comunicação</span></button>
+                <button class="aba" type="button" data-aba="1"><b>L</b><span>Liderança</span></button>
+                <button class="aba" type="button" data-aba="2"><b>I</b><span>Inteligência emocional</span></button>
+                <button class="aba" type="button" data-aba="3"><b>P</b><span>Produtividade</span></button>
+                <button class="aba" type="button" data-aba="4"><b>E</b><span>Educação financeira</span></button>
+                <button class="aba" type="button" data-aba="5"><b>S</b><span>Sistema de negócios</span></button>
+              </div>
+              <span class="janela__conta"><b data-conta>01</b> / 06</span>
+            </div>
+
+            <div class="janela__corpo">
+              <div class="letra" aria-hidden="true">
+                <div class="letra__aneis"></div>
+                <div class="letra__janela">
+                  <div class="letra__rolo" data-letras><span>C</span><span>L</span><span>I</span><span>P</span><span>E</span><span>S</span></div>
+                </div>
+              </div>
+
+              <div class="pilares">
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">C</b><span>Casa 01</span>Comunicação</p>
+                  <h3 class="pilar__tese">Quem não comunica não lidera <em>nem vende.</em></h3>
+                  <p class="pilar__texto">A primeira casa é a voz. Você aprende a organizar uma ideia, contar a própria história e falar para uma pessoa ou para mil com a mesma segurança.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Oratória e presença de palco</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Storytelling e apresentação de ideias</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Persuasão, vendas e negociação</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Sua mensagem passa a abrir portas, fechar negócios e mover pessoas.</p>
+                </article>
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">L</b><span>Casa 02</span>Liderança</p>
+                  <h3 class="pilar__tese">Ninguém atravessa o tabuleiro <em>sozinho.</em></h3>
+                  <p class="pilar__texto">Liderar é fazer o resultado acontecer por meio de outras pessoas. Você aprende a formar, alinhar e cobrar um time sem perder gente boa no caminho.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Autoliderança e exemplo</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Formação de novos líderes</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Cultura, rituais e gestão de equipe</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Um time que cresce com você e funciona quando você não está na sala.</p>
+                </article>
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">I</b><span>Casa 03</span>Inteligência emocional</p>
+                  <h3 class="pilar__tese">Quem perde a cabeça <em>perde a partida.</em></h3>
+                  <p class="pilar__texto">Pressão, crítica e medo fazem parte do jogo. Você aprende a reconhecer o que sente, decidir com clareza e manter a constância nos dias ruins.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Autoconhecimento e gestão das emoções</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Decisão sob pressão</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Disciplina, resiliência e relacionamentos</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Decisões melhores, relações mais fortes e energia para continuar.</p>
+                </article>
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">P</b><span>Casa 04</span>Produtividade</p>
+                  <h3 class="pilar__tese">Cada lance <em>conta.</em></h3>
+                  <p class="pilar__texto">Estar ocupado é diferente de avançar. Você aprende a escolher prioridades, proteger o seu tempo e transformar metas grandes em rotina semanal.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Metas, prioridades e planejamento semanal</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Rotina, hábitos e foco</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Delegação e execução</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Mais resultado nas mesmas 24 horas, com tempo para a família e para você.</p>
+                </article>
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">E</b><span>Casa 05</span>Educação financeira</p>
+                  <h3 class="pilar__tese">Ganhar é uma habilidade. <em>Manter é outra.</em></h3>
+                  <p class="pilar__texto">Renda alta sem método vira padrão de vida alto e patrimônio baixo. Você aprende a organizar, proteger e multiplicar o que ganha.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Mentalidade e organização financeira</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Separação entre as contas da pessoa e da empresa</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Reserva, investimento e patrimônio</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Dinheiro com destino certo e patrimônio que cresce todo mês.</p>
+                </article>
+
+                <article class="pilar" data-pilar>
+                  <p class="pilar__casa"><b class="pilar__letra">S</b><span>Casa 06</span>Sistema de negócios</p>
+                  <h3 class="pilar__tese">Na última casa o peão <em>é promovido.</em></h3>
+                  <p class="pilar__texto">Um negócio que depende só de você é um emprego com outro nome. Você aprende a criar processos, formar sucessores e crescer com previsibilidade.</p>
+                  <ul class="checks">
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Modelo de negócio, oferta e posicionamento</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Processos de vendas e de duplicação</li>
+                    <li><svg aria-hidden="true"><use href="#ok"/></svg>Indicadores, escala e renda recorrente</li>
+                  </ul>
+                  <p class="pilar__resultado"><span>Resultado</span>Uma empresa que cresce com processo e gera renda sem a sua presença em tudo.</p>
+                </article>
+
+              </div>
+
+              <div class="tabuleiro" aria-hidden="true">
+                <div class="tabuleiro__casas">
+                  <span>S</span><span>E</span><span>P</span><span>I</span><span>L</span><span>C</span><span class="tabuleiro__inicio"></span>
+                </div>
+                <div class="tabuleiro__peca" data-peca>
+                  <svg class="peca-peao"><use href="#peao"/></svg>
+                  <svg class="peca-dama"><use href="#dama"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMAS ============ -->
+    <section class="programas" id="programas">
+      <header class="cab cab--centro">
+        <p class="tag" data-surgir><b>a5</b>Os programas</p>
+        <h2 class="titulo grad" data-surgir>Quatro formas de <em>fazer a travessia.</em></h2>
+        <p class="cab__lead" data-surgir>O método é o mesmo. Muda o formato, o ritmo e o quanto Willian acompanha você de perto.</p>
+      </header>
+
+      <div class="bento">
+
+        <article class="cartao programa programa--foto programa--a" data-spot data-surgir>
+          <div class="programa__corpo">
+            <div class="programa__topo"><span class="etiqueta">01 · Online</span><span class="etiqueta etiqueta--clara">Programa principal</span></div>
+            <h3>Mentoria CLIPES Online</h3>
+            <p class="programa__lema">Seis meses. Um pilar por mês.</p>
+            <p class="programa__texto">Encontros ao vivo em turma reduzida, com tarefas práticas entre um encontro e outro. Para quem quer atravessar as seis casas de onde estiver.</p>
+            <ul class="checks">
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Online e ao vivo</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Gravações e materiais de cada pilar</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Comunidade de mentorados</li>
+            </ul>
+            <a class="botao botao--claro botao--p" href="#aplicar" data-interesse="Mentoria CLIPES Online">Aplicar <svg aria-hidden="true"><use href="#seta"/></svg></a>
+          </div>
+          <figure class="programa__foto" data-xadrez><img src="img/close-microfone-1100.webp" srcset="img/close-microfone-640.webp 640w, img/close-microfone-1100.webp 1100w" sizes="(min-width: 960px) 26vw, 92vw" width="1800" height="1200" loading="lazy" alt="Willian Costa falando ao microfone"></figure>
+        </article>
+
+        <article class="cartao programa programa--b" data-spot data-surgir>
+          <div class="programa__corpo">
+            <div class="programa__topo"><span class="etiqueta">02 · Presencial</span></div>
+            <h3>Imersão CLIPES Presencial</h3>
+            <p class="programa__lema">Dois dias dentro do método.</p>
+            <p class="programa__texto">Treinamento presencial intensivo, com dinâmicas, prática de palco e um plano de 90 dias para levar para casa. Três pilares por dia.</p>
+            <ul class="checks">
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Presencial, em turma</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Exercícios práticos em cada pilar</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Plano de ação de 90 dias</li>
+            </ul>
+            <a class="botao botao--vidro botao--p" href="#aplicar" data-interesse="Imersão CLIPES Presencial">Aplicar <svg aria-hidden="true"><use href="#seta"/></svg></a>
+          </div>
+        </article>
+
+        <article class="cartao programa programa--c" data-spot data-surgir>
+          <div class="programa__corpo">
+            <div class="programa__topo"><span class="etiqueta">03 · Individual</span><span class="etiqueta">Vagas limitadas</span></div>
+            <h3>Mentoria Individual</h3>
+            <p class="programa__lema">Você, Willian e o seu tabuleiro.</p>
+            <p class="programa__texto">Acompanhamento direto com Willian para líderes e empresários. O plano é desenhado para o seu momento.</p>
+            <ul class="checks">
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Encontros individuais</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Diagnóstico e plano sob medida</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Entrada somente por aplicação</li>
+            </ul>
+            <a class="botao botao--vidro botao--p" href="#aplicar" data-interesse="Mentoria Individual">Aplicar <svg aria-hidden="true"><use href="#seta"/></svg></a>
+          </div>
+        </article>
+
+        <article class="cartao programa programa--foto programa--d" data-spot data-surgir>
+          <div class="programa__corpo">
+            <div class="programa__topo"><span class="etiqueta">04 · Empresas</span></div>
+            <h3>Palestras e treinamentos para empresas</h3>
+            <p class="programa__lema">O método na sua convenção ou equipe.</p>
+            <p class="programa__texto">A palestra <em>De Peão a Um Milhão</em> e treinamentos do Método CLIPES ajustados ao objetivo do seu evento, da sua empresa ou do seu time de vendas.</p>
+            <ul class="checks">
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Palestra para convenções e eventos</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Treinamento de liderança e vendas</li>
+              <li><svg aria-hidden="true"><use href="#ok"/></svg>Conteúdo ajustado à sua equipe</li>
+            </ul>
+            <a class="botao botao--vidro botao--p" href="#aplicar" data-interesse="Palestra ou treinamento para empresa">Pedir proposta <svg aria-hidden="true"><use href="#seta"/></svg></a>
+          </div>
+          <figure class="programa__foto" data-xadrez><img src="img/palco-terno-1100.webp" srcset="img/palco-terno-640.webp 640w, img/palco-terno-1100.webp 1100w" sizes="(min-width: 960px) 26vw, 92vw" width="1800" height="1125" loading="lazy" alt="Willian Costa no palco diante do auditório cheio"></figure>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ PALCOS ============ -->
+    <section class="palcos" id="palcos" data-palcos>
+      <div class="palcos__fixo">
+        <header class="palcos__topo">
+          <div>
+            <p class="tag"><b>a6</b>Os palcos</p>
+            <h2 class="titulo titulo--m grad">Onde o método <em>é vivido.</em></h2>
+          </div>
+          <p class="palcos__dica"><span>Role para ver</span><svg aria-hidden="true"><use href="#seta"/></svg></p>
+        </header>
+        <div class="palcos__trilho" data-trilho>
+          <figure class="palco palco--larga">
+            <img src="img/bracos-abertos-1100.webp" srcset="img/bracos-abertos-640.webp 640w, img/bracos-abertos-1100.webp 1100w, img/bracos-abertos-1800.webp 1800w" sizes="(min-width: 960px) 60vw, 86vw" width="1800" height="1118" loading="lazy" alt="Willian Costa de braços abertos diante de um auditório cheio, todos com as mãos levantadas">
+            <figcaption class="pilula"><b>01</b>Auditório de pé</figcaption>
+          </figure>
+          <figure class="palco palco--alta">
+            <img src="img/close-microfone-1100.webp" srcset="img/close-microfone-640.webp 640w, img/close-microfone-1100.webp 1100w, img/close-microfone-1800.webp 1800w" sizes="(min-width: 960px) 34vw, 86vw" width="1800" height="1200" loading="lazy" alt="Willian Costa falando ao microfone durante um treinamento">
+            <figcaption class="pilula"><b>02</b>No palco</figcaption>
+          </figure>
+          <figure class="palco palco--larga">
+            <img src="img/auditorio-selfie-1100.webp" srcset="img/auditorio-selfie-640.webp 640w, img/auditorio-selfie-1100.webp 1100w, img/auditorio-selfie-1800.webp 1800w" sizes="(min-width: 960px) 52vw, 86vw" width="1800" height="1350" loading="lazy" alt="Willian Costa em primeiro plano com um grande auditório lotado atrás">
+            <figcaption class="pilula"><b>03</b>Casa cheia</figcaption>
+          </figure>
+          <figure class="palco palco--media">
+            <img src="img/grupo-palco-1100.webp" srcset="img/grupo-palco-640.webp 640w, img/grupo-palco-1100.webp 1100w, img/grupo-palco-1800.webp 1800w" sizes="(min-width: 960px) 46vw, 86vw" width="1800" height="1200" loading="lazy" alt="Willian Costa e outros líderes comemorando no palco com a plateia ao fundo">
+            <figcaption class="pilula"><b>04</b>Líderes formando líderes</figcaption>
+          </figure>
+          <figure class="palco palco--alta">
+            <img src="img/o-mentor-1100.webp" srcset="img/o-mentor-640.webp 640w, img/o-mentor-1100.webp 1100w" sizes="(min-width: 960px) 30vw, 86vw" width="1244" height="1600" loading="lazy" alt="Willian Costa no palco com o telão da palestra De Peão a Um Milhão">
+            <figcaption class="pilula"><b>05</b>De Peão a Um Milhão</figcaption>
+          </figure>
+          <figure class="palco palco--larga">
+            <img src="img/selfie-multidao-1100.webp" srcset="img/selfie-multidao-640.webp 640w, img/selfie-multidao-1100.webp 1100w, img/selfie-multidao-1800.webp 1800w" sizes="(min-width: 960px) 52vw, 86vw" width="1800" height="1350" loading="lazy" alt="Plateia de pé com as mãos levantadas ao fim de um treinamento">
+            <figcaption class="pilula"><b>06</b>Fim de treinamento</figcaption>
+          </figure>
+          <figure class="palco palco--media">
+            <img src="img/selfie-trofeu-1100.webp" srcset="img/selfie-trofeu-640.webp 640w, img/selfie-trofeu-1100.webp 1100w, img/selfie-trofeu-1800.webp 1800w" sizes="(min-width: 960px) 46vw, 86vw" width="1800" height="1350" loading="lazy" alt="Willian Costa com dois líderes e um troféu, com o salão cheio ao fundo">
+            <figcaption class="pilula"><b>07</b>Reconhecimento</figcaption>
+          </figure>
+          <figure class="palco palco--media">
+            <img src="img/plateia-selfie-1100.webp" srcset="img/plateia-selfie-640.webp 640w, img/plateia-selfie-1100.webp 1100w, img/plateia-selfie-1800.webp 1800w" sizes="(min-width: 960px) 46vw, 86vw" width="1800" height="1350" loading="lazy" alt="Willian Costa sorrindo com a plateia sentada atrás">
+            <figcaption class="pilula"><b>08</b>Perto de quem aprende</figcaption>
+          </figure>
+        </div>
+        <div class="palcos__progresso" aria-hidden="true"><i data-progresso></i></div>
+      </div>
+    </section>
+
+    <!-- ============ PARA QUEM ============ -->
+    <section class="paraquem" id="paraquem">
+      <header class="cab">
+        <p class="tag" data-surgir><b>a7</b>Para quem é</p>
+        <h2 class="titulo titulo--m grad" data-surgir>Para quem cansou de ser <em>movido pelos outros.</em></h2>
+      </header>
+      <ul class="perfis">
+        <li class="cartao" data-spot data-surgir><span>01</span><p>Você lidera uma equipe e quer formar outros líderes.</p></li>
+        <li class="cartao" data-spot data-surgir><span>02</span><p>Você empreende e sente que o negócio depende demais de você.</p></li>
+        <li class="cartao" data-spot data-surgir><span>03</span><p>Você vende e quer comunicar com mais força.</p></li>
+        <li class="cartao" data-spot data-surgir><span>04</span><p>Você já ganha bem e não vê o patrimônio crescer.</p></li>
+        <li class="cartao" data-spot data-surgir><span>05</span><p>Você está começando e quer um caminho com ordem.</p></li>
+      </ul>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="passos">
+      <header class="cab cab--centro">
+        <p class="tag" data-surgir><i></i>Como funciona</p>
+        <h2 class="titulo titulo--m grad" data-surgir>Da aplicação <em>à promoção.</em></h2>
+      </header>
+      <ol class="passos__grade">
+        <li data-surgir>
+          <span class="passos__num">01</span>
+          <h3>Aplicação</h3>
+          <p>Você preenche o formulário em dois minutos e conta o seu momento.</p>
+        </li>
+        <li data-surgir>
+          <span class="passos__num">02</span>
+          <h3>Diagnóstico</h3>
+          <p>Uma conversa para entender onde você está no tabuleiro e qual programa faz sentido.</p>
+        </li>
+        <li data-surgir>
+          <span class="passos__num">03</span>
+          <h3>Travessia</h3>
+          <p>Você avança pilar por pilar, com tarefas práticas e acompanhamento.</p>
+        </li>
+        <li data-surgir>
+          <span class="passos__num passos__num--fim"><svg aria-hidden="true"><use href="#dama"/></svg></span>
+          <h3>Promoção</h3>
+          <p>Você termina com um plano próprio para continuar crescendo sem depender da mentoria.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ DÚVIDAS ============ -->
+    <section class="duvidas" id="duvidas">
+      <header class="cab cab--centro">
+        <p class="tag" data-surgir><i></i>Dúvidas</p>
+        <h2 class="titulo titulo--m grad" data-surgir>Antes do <em>primeiro lance.</em></h2>
+      </header>
+      <div class="duvidas__lista">
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d1" id="b1">Preciso ter empresa para participar?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d1" role="region" aria-labelledby="b1"><div><p>Não. O método serve para quem empreende, para quem lidera dentro de uma empresa e para quem está começando. O pilar de sistema de negócios se adapta ao seu momento.</p></div></div>
+        </div>
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d2" id="b2">Como funcionam os encontros online?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d2" role="region" aria-labelledby="b2"><div><p>Os encontros são ao vivo, em turma reduzida. Cada mês trata de um pilar, com tarefas práticas entre os encontros. As gravações ficam disponíveis para os mentorados.</p></div></div>
+        </div>
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d3" id="b3">Onde acontecem os treinamentos presenciais?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d3" role="region" aria-labelledby="b3"><div><p>As cidades e datas das próximas turmas são informadas na conversa de diagnóstico, depois da sua aplicação.</p></div></div>
+        </div>
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d4" id="b4">Como levo uma palestra para a minha empresa?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d4" role="region" aria-labelledby="b4"><div><p>Escolha a opção de palestra ou treinamento para empresa no formulário. Você recebe uma proposta de acordo com o objetivo e o tamanho do seu evento.</p></div></div>
+        </div>
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d5" id="b5">Qual é o investimento?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d5" role="region" aria-labelledby="b5"><div><p>O valor depende do programa. Depois da aplicação, você recebe todos os detalhes na conversa de diagnóstico, sem compromisso.</p></div></div>
+        </div>
+        <div class="duvida" data-surgir>
+          <h3><button type="button" aria-expanded="false" aria-controls="d6" id="b6">Preciso seguir a ordem dos seis pilares?<i aria-hidden="true"></i></button></h3>
+          <div class="duvida__resposta" id="d6" role="region" aria-labelledby="b6"><div><p>Sim. A ordem faz parte do método: a comunicação sustenta a liderança, que sustenta as demais casas. Na mentoria individual o ritmo de cada pilar é ajustado ao seu caso.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APLICAR ============ -->
+    <section class="aplicar" id="aplicar">
+      <div class="aplicar__caixa">
+        <div class="aplicar__fundo" aria-hidden="true"></div>
+        <div class="aplicar__chamada">
+          <p class="tag" data-surgir><b>a8</b>Aplicação</p>
+          <h2 class="titulo grad" data-surgir>O próximo lance <em>é seu.</em></h2>
+          <p class="aplicar__sub" data-surgir>Preencha a aplicação. A resposta chega pelo WhatsApp, com os próximos passos e as datas das turmas.</p>
+          <ul class="aplicar__lista" data-surgir>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Leva dois minutos</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Conversa de diagnóstico sem compromisso</li>
+            <li><svg aria-hidden="true"><use href="#ok"/></svg>Indicação do programa certo para o seu momento</li>
+          </ul>
+        </div>
+
+        <form class="form" data-form novalidate data-surgir>
+          <div class="campo">
+            <label for="f-nome">Seu nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como você se chama" required>
+          </div>
+          <div class="campo">
+            <label for="f-fone">WhatsApp com DDD</label>
+            <input id="f-fone" name="fone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
+          </div>
+          <fieldset class="campo campo--opcoes">
+            <legend>O que você procura</legend>
+            <label><input type="radio" name="interesse" value="Mentoria CLIPES Online" checked><span>Mentoria online</span></label>
+            <label><input type="radio" name="interesse" value="Imersão CLIPES Presencial"><span>Imersão presencial</span></label>
+            <label><input type="radio" name="interesse" value="Mentoria Individual"><span>Mentoria individual</span></label>
+            <label><input type="radio" name="interesse" value="Palestra ou treinamento para empresa"><span>Palestra para empresa</span></label>
+          </fieldset>
+          <div class="campo">
+            <label for="f-momento">Seu momento hoje <small>(opcional)</small></label>
+            <textarea id="f-momento" name="momento" rows="3" placeholder="Conte em poucas linhas o que você faz e o que quer destravar"></textarea>
+          </div>
+          <p class="form__erro" role="alert" hidden data-form-erro>Preencha seu nome e seu WhatsApp para enviar.</p>
+          <button class="botao botao--claro botao--bloco" type="submit">Enviar aplicação pelo WhatsApp <svg aria-hidden="true"><use href="#seta"/></svg></button>
+          <p class="form__nota">Seus dados são usados só para responder a esta aplicação.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__topo">
+      <a class="nav__marca" href="#topo" aria-label="Willian Costa, início">
+        <span class="nav__logo"><svg aria-hidden="true"><use href="#peao"/></svg></span>
+        <span>Willian Costa</span>
+      </a>
+      <nav aria-label="Rodapé">
+        <a href="#historia">História</a>
+        <a href="#metodo">Método</a>
+        <a href="#programas">Programas</a>
+        <a href="#palcos">Palcos</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#aplicar" data-whats>WhatsApp</a>
+        <a href="#" data-insta rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="rodape__marca" aria-hidden="true">CLIPES</p>
+    <div class="rodape__base">
+      <span>© <span data-ano>2026</span> Willian Costa. Todos os direitos reservados.</span>
+      <span>Comunicação · Liderança · Inteligência emocional · Produtividade · Educação financeira · Sistema de negócios</span>
+    </div>
+  </footer>
+
+</body>
+</html>
